@@ -81,7 +81,7 @@ Projet pratique d'apprentissage de l'Infrastructure as Code avec Terraform sur A
 
 - **Portfolio :** [dinangelo.github.io](https://dinangelo.github.io)
 - **GitHub :** [@Dinangelo](https://github.com/Dinangelo)
-- **LinkedIn :** [Mon profil LinkedIn](www.linkedin.com/in/dinangelo)
+- **LinkedIn :** (www.linkedin.com/in/dinangelo)
 
 ---
 
